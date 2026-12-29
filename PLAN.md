@@ -2181,7 +2181,7 @@ never copied over it.
 | Repo | github.com/jayeshvorani/mein_hu_hero (personal, public), branch main, served by GitHub Pages |
 | Who pushes | Claude, as a stated exception to the "never personal GitHub" rule, for this repo only |
 | Review | Every code change goes on its own branch as a pull request; the user merges it on GitHub, and merging is what makes it live |
-| Local copy | ~/Projects/mein_hu_hero (not OneDrive, not ~/Developer) |
+| Local copy | ~/Personal-Projects/mein_hu_hero (not OneDrive, not ~/SAP-Projects-Code) |
 | In the repo | Site files, BRIEF.md, PLAN.md, tools/. Not review/ screenshots or index.backup-* files |
 
 ## Who owns what
@@ -2202,7 +2202,7 @@ never copied over it.
 
 ## Setting it up
 - [x] 1. GitHub Pages serves main, root folder, at meinhuhero.com (HTTPS on). main is not branch-protected
-- [x] 2. Cloned to ~/Projects/mein_hu_hero
+- [x] 2. Cloned to ~/Personal-Projects/mein_hu_hero
 - [x] 3. Compared. Code differed only by the three cache safeguards; GitHub's notes had nothing the local ones lacked; show.json left as on GitHub
 - [x] 4. Carried across: index.html, editor.js, sw.js (safeguards), BRIEF.md, PLAN.md, tools/
 - [x] 5. .gitignore added; the three index.backup-* files removed from the repo (still in git history)
